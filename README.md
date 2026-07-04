@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Abisheik R 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=2nd-Year+ECE+Student+%40+KCE;Frontend+%26+C+Developer;Learning+Git%2C+JS+%26+C+every+day;Building+small+projects%2C+one+repo+at+a+time&font=Fira%20Code&center=true&width=600&height=45&color=58A6FF&vCenter=true&size=22" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=3rd-Year+ECE+Student+%40+KCE;Frontend+%26+Java+Developer;Learning+Git%2Java+JS+%26+ML+every+day;Building+small+projects%2C+one+repo+at+a+time&font=Fira%20Code&center=true&width=600&height=45&color=58A6FF&vCenter=true&size=22" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 2nd-year **Electronics & Communication Engineering** student at **KCE** &nbsp;·&nbsp; ECE '27
-- 🌱 Currently learning **Git, JavaScript & C**
-- 💻 Interested in **frontend development** and **C programming**
+- 🎓 3rd-year **Electronics & Communication Engineering** student at **KCE** &nbsp;·&nbsp; ECE '27
+- 🌱 Currently learning **Git, JavaScript & JAVA**
+- 💻 Interested in **frontend development** and **Java programming**
 - 🚀 I like turning small ideas into working web/console projects
 - 📍 Based in Coimbatore, India
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/abisheikece2024)
